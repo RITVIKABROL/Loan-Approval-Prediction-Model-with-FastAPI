@@ -1,0 +1,20 @@
+Steps for Loan Prediction With FastAPI
+
+In this we have 2 files, one is for training the model and one is for testing the model. I have used logistic regression to train the model along with that I used Label Encoder and Standard Scaler so that the data is more accessible for different evaluations and Standard Scaler to get all  the values on the same scale to avoid any sort of problems and misleading judgements.
+
+Training of Train and Test is done separately but the pre-processing steps are same for both of the csv files.
+
+There is a column called loan_id which is not required for this and is better suggested to drop that column.
+
+At the end of the ipynb file I have created two pkl files, one command that you have to run to create the model file at the very end = joblib.dump(lr, "loan_model.pkl") , which then are used to access the model and the scaled data in the api file called pymain.
+
+Installation of fastAPI and uvicorn is mandatory as the API is tested on the Swagger UI of FastAPI.
+
+FastAPI:
+
+For the FastAPI we have used FastAPI, UVICORN and Pydantric - BaseModel for the validation of the data inout in the API.
+
+Along with this we have used try-catch exception handling just incase we run into a " 500 Internal Server Error " during the testing of the API in the Swagger UI window.
+
+Test the Model and have experiments with the it.
+
